@@ -1,1 +1,13 @@
+{
+  "ip": "KingIndonesiaMC.aternos.me",
+  "port": 63448,
+  "username": "BotAFK_24/7",
+  "version": 1.20.1,
+  "autoLogin": {
+    "enabled": false,
+    "password": "99999"
+  },
+  "antiAfkInterval": 30000,
+  "reconnectDelay": 15000
+}
 
