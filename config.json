@@ -1,13 +1,9 @@
 {
-  "ip": "therealsmp.falix.me",
-  "port": 33881,
-  "username": "bob",
-  "version": 1.26.3.1,
-  "autoLogin": {
-    "enabled": false,
-    "password": "99999"
-  },
-  "antiAfkInterval": 30000,
-  "reconnectDelay": 15000
+  "serverHost": "therealsmp.falix.me",
+  "serverPort": 33881,
+  "botUsername": "AFK_Bot",
+  "autoReconnect": true,
+  "reconnectDelay": 5000
 }
+
 
